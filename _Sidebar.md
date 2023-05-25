@@ -1,2 +1,2 @@
-[Home](https://github.com/Jam00ie/CS50.wiki.git)
+[Home](https://github.com/Jam00ie/CS50/wiki)
 * CS50x
