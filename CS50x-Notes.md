@@ -1,1 +1,1 @@
-# week 0
+# Week 0 - Scratch
