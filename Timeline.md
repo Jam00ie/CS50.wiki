@@ -1,5 +1,14 @@
-## 2023-05-25
-Day 1. 5H 31M
+## Day 1
+2023-05-25
 
-Went through the week 0 lecture, and figured out my idea for pset1.
+5H 30M
+
+Went through the week 0 lecture, and figured out my idea for the Scratch project.
 Started working on game assets on Procreate.
+
+## Day 2
+2023-05-25
+
+2H 00M
+
+Made game assets on Procreate for the Scratch project.
