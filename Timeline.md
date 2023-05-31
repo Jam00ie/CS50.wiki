@@ -10,3 +10,27 @@ Started working on game assets on Procreate.
 [2H 00M]
 
 Made game assets on Procreate for the Scratch project.
+
+### Day 3: 2023-05-27
+
+[2H 30M]
+
+Continued making game assets on Procreate for the Scratch project.
+
+### Day 4: 2023-05-29
+
+[5H 00M]
+
+Started implementing functions into Scratch. 
+
+### Day 5: 2023-05-30
+
+[4H 00M]
+
+Continued coding in Scratch. Made additional game assets as well.
+
+### Day 6: 2023-05-31
+
+[3H 00M]
+
+Finished up Scratch Project.
