@@ -34,3 +34,9 @@ Continued coding in Scratch. Made additional game assets as well.
 [3H 00M]
 
 Finished up Scratch Project.
+
+### Day 7: 2023-06-03
+
+[2H 00M]
+
+Watched week 1 lecture.
