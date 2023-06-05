@@ -40,3 +40,9 @@ Finished up Scratch Project.
 [2H 00M]
 
 Watched week 1 lecture.
+
+### Day 8: 2023-06-04
+
+[2H 50M]
+
+Did labs/problems population, debug, half, prime, and hello.
