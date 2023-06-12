@@ -46,3 +46,9 @@ Watched week 1 lecture.
 [2H 50M]
 
 Did labs/problems population, debug, half, prime, and hello.
+
+### Day 9: 2023-06-06
+
+[2H 50M]
+
+Did mario.more and most of credit.
