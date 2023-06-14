@@ -52,3 +52,9 @@ Did labs/problems population, debug, half, prime, and hello.
 [2H 50M]
 
 Did mario.more and most of credit.
+
+### Day 10: 2023-06-13
+
+[4H 30M]
+
+Finished up rest of credit, watched week 2 videos and did lab 2, practice problems, and ps2.
