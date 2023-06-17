@@ -58,3 +58,9 @@ Did mario.more and most of credit.
 [4H 30M]
 
 Finished up rest of credit, watched week 2 videos and did lab 2, practice problems, and ps2.
+
+### Day 11: 2023-06-16
+
+[3H]
+
+Watched week 3 videos, did lab 3, practice problems and plurality.
