@@ -64,3 +64,9 @@ Finished up rest of credit, watched week 2 videos and did lab 2, practice proble
 [3H]
 
 Watched week 3 videos, did lab 3, practice problems and plurality.
+
+### Day 12: 2023-06-20
+
+[2H 30M]
+
+Tideman!
