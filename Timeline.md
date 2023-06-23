@@ -70,3 +70,9 @@ Watched week 3 videos, did lab 3, practice problems and plurality.
 [2H 30M]
 
 Tideman!
+
+### Day 13: 2023-06-23
+
+[2H 20M]
+
+Week 4 lecture, and did a bit of volume.
