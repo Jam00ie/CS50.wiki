@@ -76,3 +76,9 @@ Tideman!
 [2H 20M]
 
 Week 4 lecture, and did a bit of volume.
+
+### Day 14: 2023-06-24
+
+[2H]
+
+Volume, bottom-up, license.
