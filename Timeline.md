@@ -88,3 +88,9 @@ Volume, bottom-up, license.
 [5H]
 
 Filter-more and reverse.
+
+### Day 16: 2023-07-18
+
+[3H]
+
+wk5 lecture, inheritance, trie, and started speller.
