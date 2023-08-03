@@ -94,3 +94,9 @@ Filter-more and reverse.
 [3H]
 
 wk5 lecture, inheritance, trie, and started speller.
+
+### Day 17: 2023-07-29
+
+[6H]
+
+Finished speller.
