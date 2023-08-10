@@ -100,3 +100,9 @@ wk5 lecture, inheritance, trie, and started speller.
 [6H]
 
 Finished speller.
+
+### Day 18: 2023-08-05
+
+[1H 51M]
+
+Watched wk6 lecture, and lab.
