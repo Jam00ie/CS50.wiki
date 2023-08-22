@@ -105,4 +105,16 @@ Finished speller.
 
 [1H 51M]
 
-Watched wk6 lecture, and lab.
+Watched wk6 lecture, and did lab.
+
+### Day 19: 2023-08-21
+
+[2H 45M]
+
+Sentimental hello, mario-more, and credit.
+
+### Day 20: 2023-08-22
+
+[H M]
+
+Sentimental readability, and DNA. 
