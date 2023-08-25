@@ -115,6 +115,12 @@ Sentimental hello, mario-more, and credit.
 
 ### Day 20: 2023-08-22
 
+[5H 08M]
+
+Sentimental readability, and DNA. Wk 7 lecture.
+
+### Day 21: 2023-08-25
+
 [H M]
 
-Sentimental readability, and DNA. 
+Songs, 
