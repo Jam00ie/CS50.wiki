@@ -123,4 +123,4 @@ Sentimental readability, and DNA. Wk 7 lecture.
 
 [H M]
 
-Songs, 
+Songs, movies, fiftyville. Wk 8 lecture.
